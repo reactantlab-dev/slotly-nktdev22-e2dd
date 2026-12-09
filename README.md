@@ -1,4 +1,4 @@
-# Slotly
+# Slotly !!!
 
 Onlinee booking for small salons and studios: clients pick a service, a specialist and a free time, then manage their bookings.
 
